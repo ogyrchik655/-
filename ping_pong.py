@@ -3,6 +3,7 @@ pygame.init()
 clock = pygame.time.Clock()
 
 floor = "floor.png"
+ball = "ball.png"
 
 win_height = 500
 win_width = 700
@@ -43,9 +44,20 @@ class Player2(Parent):
             self.rect.x -= self.speed
         if keys[pygame.K_D] and self.rect.x < win_width - 80:
             self.rect.x += self.speed
+
+# class Ball22(Parent):
+#      def update(self):
+#        self.rect.y += self.speed
+    
+#        if self.rect.y > win_height:
+           
+           
+
         
 floor1 = Player1(floor, 5, win_height - 100, 80, 100, 10)
 floor2 = Player1(floor, 5, win_height - 300, 80, 100, 10)
+ball1 = Ball22(ball, 10, win_height - 200, 80, 100, 10)
+
 
 game = True
 finish = False
